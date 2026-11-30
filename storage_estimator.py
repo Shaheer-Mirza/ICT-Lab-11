@@ -1,6 +1,7 @@
 student_name = input("\nEnter your name: ")
 file_count = int(input("\nEnter number of files: "))
 average_size_mb = float(input("Enter average file size in MB: "))
+print("Making a controlled merge conflict to test the merge conflict resolution process.")
 upload_speed_mbps = float(input("Enter upload speed in Mbps: "))
 #The upload speed is in Megabits per second
 total_mb = file_count * average_size_mb
